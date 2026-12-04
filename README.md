@@ -1,0 +1,46 @@
+# The Red Awakening
+
+A pixel-art zombie survival story where your choices decide who lives, who trusts you, and what happens to the cure in your blood.
+
+Seven days before the end of the world, no one believed it. On Day 8, everyone did.
+
+## Download and install (Windows)
+
+1. Go to **[Releases](../../releases/latest)** and download `TheRedAwakening-Setup-<version>.exe`.
+2. Run it and follow the installer.
+3. Windows may show **"Windows protected your PC"** because the game isn't code-signed. Click **More info**, then **Run anyway**.
+
+The game installs just for your Windows account (no administrator rights needed) and adds a Start menu shortcut.
+
+## Upgrade
+
+Download the newest installer from **[Releases](../../releases/latest)** and run it over your current install. Your saves, achievements and settings are kept.
+
+## What's in the game
+
+- **A prologue and four chapters:** the week before the outbreak, Day 8 and Navy Pier, building a Haven, a rescue raid on a cult's church, and Fort Sheridan.
+- **Two ways to play:**
+  - **Herms:** a med student with a story already written around him.
+  - **Your own survivor:** your own look, job and hobbies, and a very different week before the outbreak. You meet everyone as strangers.
+- **Choices that come back:** trust, romance, factions, who you save and who you leave. Characters react to what you do, and people can walk away.
+- **A group to run:** teams for missions, jobs at your Haven, crafting, trading, vehicles, and councils where the group decides who decides.
+- **29 endings and 140+ achievements.**
+- **Sound and music,** made from scratch for the game.
+
+## Controls
+
+| Key | Action |
+| --- | --- |
+| Click / Space | Skip the typing |
+| 1-9 | Choose |
+| Mouse wheel / arrows | Scroll the story text |
+| C | Stats |
+| I | Gear |
+| A | Achievements |
+| O | Show or hide the odds on stat checks |
+| T | Text speed (Slow, Normal, Fast, Instant) |
+| M | Sound on or off |
+
+## System requirements
+
+Windows 10 or 11 (64-bit). About 150 MB of disk space.
