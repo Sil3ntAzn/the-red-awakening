@@ -4,6 +4,16 @@ A pixel-art zombie survival story where your choices decide who lives, who trust
 
 Seven days before the end of the world, no one believed it. On Day 8, everyone did.
 
+## Play on iPhone, iPad, Android or Mac
+
+Open **[sil3ntazn.github.io/the-red-awakening](https://sil3ntazn.github.io/the-red-awakening/)** in Safari (or any modern browser). Nothing to install.
+
+- Turn your phone sideways: the game is landscape.
+- The first load is about 75 MB, so Wi-Fi helps. After that it opens quickly.
+- **Make it an app:** in Safari, tap **Share**, then **Add to Home Screen**. It opens full screen from its own icon.
+- Tap to skip the typing, drag the story to scroll, and use **OPTIONS** (top right) for sound, text speed and odds.
+- Your saves stay in that browser on that device. Clearing Safari's website data deletes them.
+
 ## Download and install (Windows)
 
 1. Go to **[Releases](../../releases/latest)** and download `TheRedAwakening-Setup-<version>.exe`.
