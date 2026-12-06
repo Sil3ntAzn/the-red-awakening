@@ -28,7 +28,7 @@ Download the newest installer from **[Releases](../../releases/latest)** and run
 
 ## What's in the game
 
-- **A prologue and four chapters:** the week before the outbreak, Day 8 and Navy Pier, building a Haven, a rescue raid on a cult's church, and Fort Sheridan.
+- **A prologue, four chapters and the start of a fifth:** the week before the outbreak, Day 8 and Navy Pier, building a Haven, a rescue raid on a cult's church, Fort Sheridan, and now the Lantern: a helicopter in the night, a leaflet promising a cure, and a lighthouse where people are sold.
 - **Two ways to play:**
   - **Herms:** a med student with a story already written around him.
   - **Your own survivor:** your own look, job and hobbies, and a very different week before the outbreak. You meet everyone as strangers. The immune man from Navy Pier is someone else, and what happens to him is up to you: free him, recruit him, take his blood, or kill him for it. The Navy, a cult and a marshal all come looking for him, and for you.
