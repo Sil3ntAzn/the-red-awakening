@@ -33,6 +33,8 @@ Download the newest installer from **[Releases](../../releases/latest)** and run
   - **Herms:** a med student with a story already written around him.
   - **Your own survivor:** your own look, job and hobbies, and a very different week before the outbreak. You meet everyone as strangers. The immune man from Navy Pier is someone else, and what happens to him is up to you: free him, recruit him, take his blood, or kill him for it. The Navy, a cult and a marshal all come looking for him, and for you.
 - **Choices that come back:** trust, romance, factions, who you save and who you leave. Characters react to what you do, and people can walk away.
+- **Hearts and grudges:** companions fall for each other, depending on who they're drawn to and what you do. Romance more than one person and expect jealousy, fights and walkouts. Let someone's trust in you collapse and they may betray the group.
+- **Three difficulties:** Story, Survivor (the default) and Nightmare, in OPTIONS.
 - **A group to run:** teams for missions, jobs at your Haven, crafting, trading, vehicles, and councils where the group decides who decides.
 - **29 endings and 140+ achievements.**
 - **Sound and music,** made from scratch for the game.
